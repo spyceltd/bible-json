@@ -1,0 +1,120 @@
+[
+  {
+    "category": "Creation & Early Humanity",
+    "topics": [
+      { "name": "Creation of the world", "books": ["Genesis"], "keywords": ["created","beginning","earth","heaven"] },
+      { "name": "Adam & Eve", "books": ["Genesis"], "keywords": ["Adam","Eve","garden"] },
+      { "name": "Cain & Abel", "books": ["Genesis"], "keywords": ["Cain","Abel"] },
+      { "name": "The Flood (Noah)", "books": ["Genesis"], "keywords": ["Noah","Flood","ark","rain"] },
+      { "name": "Tower of Babel", "books": ["Genesis"], "keywords": ["Babel","tower","scattered"] }
+    ]
+  },
+  {
+    "category": "Patriarchs & Family Line",
+    "topics": [
+      { "name": "Abraham’s journey", "books":["Genesis"], "keywords":["Abraham"] },
+      { "name": "Isaac’s life", "books":["Genesis"], "keywords":["Isaac"] },
+      { "name": "Jacob & Esau", "books":["Genesis"], "keywords":["Jacob","Esau"] },
+      { "name": "Joseph in Egypt", "books":["Genesis"], "keywords":["Joseph"] },
+      { "name": "Twelve tribes beginnings", "books":["Genesis"], "keywords":["tribes","Israelites"] }
+    ]
+  },
+  {
+    "category": "Israel in Egypt & Exodus",
+    "topics": [
+      { "name": "Moses’ birth", "books":["Exodus"], "keywords":["Moses","birth"] },
+      { "name": "Burning bush", "books":["Exodus"], "keywords":["burning bush","Moses"] },
+      { "name": "Ten plagues", "books":["Exodus"], "keywords":["plagues"] },
+      { "name": "Red Sea crossing", "books":["Exodus"], "keywords":["Red Sea"] },
+      { "name": "Wilderness journey", "books":["Exodus","Numbers"], "keywords":["wilderness"] },
+      { "name": "Ten commandments", "books":["Exodus"], "keywords":["commandments"] },
+      { "name": "Bronze serpent", "books":["Numbers"], "keywords":["serpent"] },
+      { "name": "Moses passes leadership to Joshua", "books":["Deuteronomy"], "keywords":["Joshua"] }
+    ]
+  },
+  {
+    "category": "Conquest & Settlement",
+    "topics": [
+      { "name": "Joshua leads Israel", "books":["Joshua"], "keywords":["Joshua"] },
+      { "name": "Jericho falls", "books":["Joshua"], "keywords":["Jericho"] },
+      { "name": "Promised Land division", "books":["Joshua"], "keywords":["division","land"] }
+    ]
+  },
+  {
+    "category": "Judges Era",
+    "topics": [
+      { "name": "Othniel, Ehud, Shamgar", "books":["Judges"], "keywords":["Othniel","Ehud","Shamgar"] },
+      { "name": "Deborah & Barak", "books":["Judges"], "keywords":["Deborah","Barak"] },
+      { "name": "Gideon", "books":["Judges"], "keywords":["Gideon"] },
+      { "name": "Jephthah", "books":["Judges"], "keywords":["Jephthah"] },
+      { "name": "Samson", "books":["Judges"], "keywords":["Samson"] }
+    ]
+  },
+  {
+    "category": "Stories of Ruth & Samuel",
+    "topics": [
+      { "name": "Ruth & Boaz", "books":["Ruth"], "keywords":["Ruth","Boaz"] },
+      { "name": "Eli & Samuel", "books":["1 Samuel"], "keywords":["Eli","Samuel"] },
+      { "name": "Ark capture & return", "books":["1 Samuel"], "keywords":["ark","capture","return"] }
+    ]
+  },
+  {
+    "category": "Kings & Kingdoms",
+    "topics": [
+      { "name": "Saul", "books":["1 Samuel","2 Samuel"], "keywords":["Saul"] },
+      { "name": "David", "books":["1 Samuel","2 Samuel"], "keywords":["David"] },
+      { "name": "Solomon", "books":["1 Kings","2 Chronicles"], "keywords":["Solomon","wisdom"] },
+      { "name": "Divided Kingdom", "books":["1 Kings","2 Kings"], "keywords":["Rehoboam","Jeroboam","Elijah","Elisha"] }
+    ]
+  },
+  {
+    "category": "Exile Stories",
+    "topics": [
+      { "name": "Assyrian exile", "books":["2 Kings"], "keywords":["Assyria","exile"] },
+      { "name": "Babylonian exile", "books":["2 Kings","Jeremiah"], "keywords":["Babylon","exile"] },
+      { "name": "Jerusalem destroyed", "books":["Jeremiah"], "keywords":["Jerusalem","destroyed"] }
+    ]
+  },
+  {
+    "category": "Stories in Prophetic Books",
+    "topics": [
+      { "name": "Isaiah’s calling", "books":["Isaiah"], "keywords":["Isaiah"] },
+      { "name": "Jeremiah’s life events", "books":["Jeremiah"], "keywords":["Jeremiah"] },
+      { "name": "Daniel’s stories", "books":["Daniel"], "keywords":["Daniel","lion","fiery furnace","dreams"] },
+      { "name": "Hosea’s personal story", "books":["Hosea"], "keywords":["Hosea"] },
+      { "name": "Jonah’s mission to Nineveh", "books":["Jonah"], "keywords":["Jonah","Nineveh"] }
+    ]
+  },
+  {
+    "category": "Restoration Stories",
+    "topics": [
+      { "name": "Return from exile", "books":["Ezra","Nehemiah"], "keywords":["return","exile"] },
+      { "name": "Zerubbabel rebuilds temple", "books":["Ezra"], "keywords":["Zerubbabel","temple"] },
+      { "name": "Ezra restores the law", "books":["Ezra"], "keywords":["Ezra","law"] },
+      { "name": "Nehemiah rebuilds the walls", "books":["Nehemiah"], "keywords":["Nehemiah","walls"] },
+      { "name": "Esther saves her people", "books":["Esther"], "keywords":["Esther"] }
+    ]
+  },
+  {
+    "category": "Life of Jesus (Gospels)",
+    "topics": [
+      { "name": "Birth & Early Life", "books":["Matthew","Luke"], "keywords":["birth","Jesus"] },
+      { "name": "Teachings & Miracles", "books":["Matthew","Mark","Luke","John"], "keywords":["miracles","parables","healing","raise"] },
+      { "name": "Disciples & Ministry", "books":["Matthew","Mark","Luke","John"], "keywords":["disciples","sermon","transfiguration"] },
+      { "name": "Final Week", "books":["Matthew","Mark","Luke","John"], "keywords":["last supper","arrest","crucifixion","resurrection","ascension"] }
+    ]
+  },
+  {
+    "category": "Early Church (Acts)",
+    "topics": [
+      { "name": "Pentecost & Holy Spirit", "books":["Acts"], "keywords":["Pentecost","Holy Spirit"] },
+      { "name": "Peter’s leadership", "books":["Acts"], "keywords":["Peter"] },
+      { "name": "Ananias & Sapphira", "books":["Acts"], "keywords":["Ananias","Sapphira"] },
+      { "name": "Stephen’s martyrdom", "books":["Acts"], "keywords":["Stephen"] },
+      { "name": "Philip’s ministry", "books":["Acts"], "keywords":["Philip"] },
+      { "name": "Conversion of Paul", "books":["Acts"], "keywords":["Paul"] },
+      { "name": "Paul’s journeys & trials", "books":["Acts"], "keywords":["Paul","missionary","trials"] },
+      { "name": "Council in Jerusalem", "books":["Acts"], "keywords":["Jerusalem","council"] }
+    ]
+  }
+]

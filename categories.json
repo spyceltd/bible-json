@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Pentateuch / Law",
+    "topics": [
+      {
+        "name": "Creation",
+        "books": ["Genesis"]
+      },
+      {
+        "name": "Faith",
+        "books": ["Genesis","Exodus","Leviticus","Numbers","Deuteronomy"]
+      },
+      {
+        "name": "Obedience",
+        "books": ["Genesis","Exodus","Leviticus","Numbers","Deuteronomy"]
+      },
+      {
+        "name": "Holiness",
+        "books": ["Leviticus","Numbers","Deuteronomy"]
+      },
+      {
+        "name": "Covenant",
+        "books": ["Genesis","Exodus","Leviticus","Numbers","Deuteronomy"]
+      },
+      {
+        "name": "Sin",
+        "books": ["Genesis","Exodus","Leviticus","Numbers","Deuteronomy"]
+      },
+      {
+        "name": "Salvation",
+        "books": ["Genesis","Exodus","Leviticus","Numbers","Deuteronomy"]
+      },
+      {
+        "name": "Prayer",
+        "books": ["Genesis","Exodus","Deuteronomy"]
+      },
+      {
+        "name": "Blessings",
+        "books": ["Genesis","Exodus","Deuteronomy"]
+      }
+    ]
+  },
+  {
+    "name": "Historical Books",
+    "topics": [
+      { "name": "Faith", "books": ["Joshua","Judges","Ruth","1 Samuel","2 Samuel","1 Kings","2 Kings","1 Chronicles","2 Chronicles","Ezra","Nehemiah","Esther"] },
+      { "name": "Obedience", "books": ["Joshua","Judges","1 Samuel","2 Samuel","1 Kings","2 Kings","1 Chronicles","2 Chronicles"] },
+      { "name": "Leadership", "books": ["Joshua","Judges","1 Samuel","2 Samuel","1 Kings","2 Kings","Nehemiah"] },
+      { "name": "Justice", "books": ["Judges","1 Samuel","2 Kings","Nehemiah"] },
+      { "name": "Hope", "books": ["Ruth","Ezra","Nehemiah","Esther"] },
+      { "name": "Covenant", "books": ["Joshua","Nehemiah","Ezra"] },
+      { "name": "Family", "books": ["Ruth","Esther","1 Chronicles"] },
+      { "name": "Miracles", "books": ["Joshua","Exodus","Nehemiah"] },
+      { "name": "Blessings", "books": ["Joshua","Ruth","1 Chronicles","Ezra"] },
+      { "name": "Suffering", "books": ["Job","Esther","Nehemiah"] }
+    ]
+  },
+  {
+    "name": "Wisdom / Poetry",
+    "topics": [
+      { "name": "Wisdom", "books": ["Job","Proverbs","Ecclesiastes","Psalms","Song of Solomon"] },
+      { "name": "Faith", "books": ["Job","Psalms","Proverbs"] },
+      { "name": "Prayer", "books": ["Psalms","Job"] },
+      { "name": "Love", "books": ["Song of Solomon","Psalms","Proverbs"] },
+      { "name": "Suffering", "books": ["Job","Psalms"] },
+      { "name": "Hope", "books": ["Psalms","Ecclesiastes"] },
+      { "name": "Worship", "books": ["Psalms","Song of Solomon"] },
+      { "name": "Forgiveness", "books": ["Psalms","Proverbs"] },
+      { "name": "Obedience", "books": ["Proverbs","Ecclesiastes"] }
+    ]
+  },
+  {
+    "name": "Major Prophets",
+    "topics": [
+      { "name": "Prophecy", "books": ["Isaiah","Jeremiah","Ezekiel","Daniel"] },
+      { "name": "Faith", "books": ["Isaiah","Jeremiah","Daniel"] },
+      { "name": "Judgment", "books": ["Jeremiah","Ezekiel","Daniel"] },
+      { "name": "Hope", "books": ["Isaiah","Jeremiah","Daniel"] },
+      { "name": "Salvation", "books": ["Isaiah","Daniel"] },
+      { "name": "Obedience", "books": ["Isaiah","Jeremiah","Ezekiel"] },
+      { "name": "Justice", "books": ["Isaiah","Ezekiel"] },
+      { "name": "End Times", "books": ["Daniel","Isaiah"] },
+      { "name": "Miracles", "books": ["Daniel","Isaiah"] }
+    ]
+  },
+  {
+    "name": "Minor Prophets",
+    "topics": [
+      { "name": "Prophecy", "books": ["Hosea","Joel","Amos","Obadiah","Jonah","Micah","Nahum","Habakkuk","Zephaniah","Haggai","Zechariah","Malachi"] },
+      { "name": "Faith", "books": ["Hosea","Joel","Amos","Micah","Zechariah"] },
+      { "name": "Repentance", "books": ["Hosea","Joel","Amos","Jonah","Micah"] },
+      { "name": "Justice", "books": ["Amos","Micah","Zechariah"] },
+      { "name": "Judgment", "books": ["Joel","Amos","Obadiah","Nahum"] },
+      { "name": "Hope", "books": ["Haggai","Zechariah","Malachi"] },
+      { "name": "Obedience", "books": ["Hosea","Zechariah"] },
+      { "name": "Mercy", "books": ["Jonah","Hosea"] },
+      { "name": "Forgiveness", "books": ["Hosea","Joel","Micah"] }
+    ]
+  },
+  {
+    "name": "Gospels",
+    "topics": [
+      { "name": "Faith", "books": ["Matthew","Mark","Luke","John"] },
+      { "name": "Love", "books": ["Matthew","Mark","Luke","John"] },
+      { "name": "Salvation", "books": ["Matthew","Mark","Luke","John"] },
+      { "name": "Prayer", "books": ["Matthew","Luke","John"] },
+      { "name": "Miracles", "books": ["Matthew","Mark","Luke","John"] },
+      { "name": "Obedience", "books": ["Matthew","Mark","Luke","John"] },
+      { "name": "Forgiveness", "books": ["Matthew","Luke","John"] },
+      { "name": "Hope", "books": ["Matthew","Luke"] },
+      { "name": "Worship", "books": ["Matthew","John"] },
+      { "name": "End Times", "books": ["Matthew","Mark","Luke","John"] }
+    ]
+  },
+  {
+    "name": "Church History",
+    "topics": [
+      { "name": "Faith", "books": ["Acts"] },
+      { "name": "Prayer", "books": ["Acts"] },
+      { "name": "Miracles", "books": ["Acts"] },
+      { "name": "Obedience", "books": ["Acts"] },
+      { "name": "Leadership", "books": ["Acts"] },
+      { "name": "Spiritual Gifts", "books": ["Acts"] },
+      { "name": "Hope", "books": ["Acts"] },
+      { "name": "Salvation", "books": ["Acts"] }
+    ]
+  },
+  {
+    "name": "Paul's Letters",
+    "topics": [
+      { "name": "Faith", "books": ["Romans","1 Corinthians","2 Corinthians","Galatians","Ephesians","Philippians","Colossians","1 Thessalonians","2 Thessalonians","1 Timothy","2 Timothy","Titus","Philemon"] },
+      { "name": "Love", "books": ["Romans","1 Corinthians","2 Corinthians","Galatians","Ephesians","Philippians","Colossians"] },
+      { "name": "Grace", "books": ["Romans","Ephesians","Galatians"] },
+      { "name": "Salvation", "books": ["Romans","Ephesians","Philippians"] },
+      { "name": "Obedience", "books": ["Romans","1 Corinthians","2 Corinthians","Galatians"] },
+      { "name": "Prayer", "books": ["1 Corinthians","Philippians","Colossians"] },
+      { "name": "Spiritual Gifts", "books": ["1 Corinthians","Ephesians","1 Thessalonians"] },
+      { "name": "Christian Living", "books": ["Romans","1 Corinthians","Ephesians","Colossians","Philippians"] },
+      { "name": "Forgiveness", "books": ["1 Corinthians","2 Corinthians","Colossians"] },
+      { "name": "Hope", "books": ["Romans","Philippians","Ephesians"] },
+      { "name": "Church Life", "books": ["1 Corinthians","2 Corinthians","1 Thessalonians"] }
+    ]
+  },
+  {
+    "name": "General Letters",
+    "topics": [
+      { "name": "Faith", "books": ["Hebrews","James","1 Peter","2 Peter","1 John","2 John","3 John","Jude"] },
+      { "name": "Love", "books": ["James","1 Peter","1 John","3 John"] },
+      { "name": "Obedience", "books": ["Hebrews","James","1 Peter","2 Peter"] },
+      { "name": "Hope", "books": ["Hebrews","James","1 Peter","1 John"] },
+      { "name": "Forgiveness", "books": ["James","1 John","2 John"] },
+      { "name": "Prayer", "books": ["James","1 Peter"] },
+      { "name": "Suffering", "books": ["Hebrews","1 Peter"] },
+      { "name": "Holiness", "books": ["Hebrews","1 Peter"] },
+      { "name": "Christian Living", "books": ["James","1 Peter"] }
+    ]
+  },
+  {
+    "name": "Prophecy",
+    "topics": [
+      { "name": "Faith", "books": ["Revelation"] },
+      { "name": "End Times", "books": ["Revelation"] },
+      { "name": "Hope", "books": ["Revelation"] },
+      { "name": "Judgment", "books": ["Revelation"] },
+      { "name": "Salvation", "books": ["Revelation"] },
+      { "name": "Worship", "books": ["Revelation"] },
+      { "name": "Spiritual Warfare", "books": ["Revelation"] }
+    ]
+  }
+]
